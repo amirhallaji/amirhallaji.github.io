@@ -94,13 +94,13 @@ export const publications = [
 
 export const experiences = [
   {
-    logos: [],
-    title: "Senior AI Forward Deployed Engineer",
-  },
-  {
     logos: [snapp],
     title: "(2022 - Now), Snapp Inc",
-    roles: ["Senior Software Engineer", "Software Engineer"],
+    roles: [
+      "Senior AI Forward Deployed Engineer",
+      "Senior Software Engineer",
+      "Software Engineer",
+    ],
     type: "ol",
     body: [
       "Built and operated production services on the AI Pricing team that handle 400+ RPS under live traffic",

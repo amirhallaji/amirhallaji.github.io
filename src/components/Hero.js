@@ -1,4 +1,4 @@
-import amirHallaji from "../assets/images/amirhallaji.webp";
+import amirHallaji from "../assets/images/amirhallaji-avatar.webp";
 import "../styles/Hero.css";
 import Button from "./Button";
 import { useGoToSection } from "./SiteNav";
@@ -14,8 +14,8 @@ const Hero = () => {
           src={amirHallaji}
           alt="Amir Hallaji"
           className="heroImage"
-          width={800}
-          height={1000}
+          width={386}
+          height={386}
           fetchPriority="high"
           decoding="async"
         />

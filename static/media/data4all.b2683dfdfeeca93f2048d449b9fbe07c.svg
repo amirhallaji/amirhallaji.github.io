@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="DataHub">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B5BD6"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+  <ellipse cx="16" cy="11" rx="7.25" ry="2.35" fill="#F8FAFC"/>
+  <path
+    d="M8.75 11v5.75c0 1.28 3.26 2.32 7.25 2.32s7.25-1.04 7.25-2.32V11"
+    stroke="#F8FAFC"
+    stroke-width="1.65"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <ellipse cx="16" cy="16.75" rx="7.25" ry="2.35" fill="#E2E8F0" fill-opacity="0.92"/>
+  <path
+    d="M8.75 16.75v5.75c0 1.28 3.26 2.32 7.25 2.32s7.25-1.04 7.25-2.32v-5.75"
+    stroke="#E2E8F0"
+    stroke-width="1.65"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-opacity="0.95"
+  />
+  <circle cx="23.25" cy="8.75" r="2.15" fill="#2DD4BF"/>
+</svg>

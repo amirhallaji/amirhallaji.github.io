@@ -2,7 +2,6 @@ import "../styles/Footer.css";
 import Button from "./Button";
 import Logo from "./Logo";
 import SiteNav from "./SiteNav";
-import { resumePagePath } from "../lib/resume";
 import { Link } from "react-router-dom";
 
 const Footer = () => {
@@ -21,7 +20,7 @@ const Footer = () => {
             <SiteNav />
           </nav>
         </section>
-        <Button to={resumePagePath}>Download Resume</Button>
+        <Button href="mailto:me@amirhallaji.com">Email me</Button>
       </section>
     </footer>
   );

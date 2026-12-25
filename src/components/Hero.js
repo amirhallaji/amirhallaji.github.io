@@ -2,7 +2,6 @@ import amirHallaji from "../assets/images/amirhallaji-avatar.webp";
 import "../styles/Hero.css";
 import Button from "./Button";
 import { useGoToSection } from "./SiteNav";
-import { resumePagePath } from "../lib/resume";
 
 const Hero = () => {
   const goToSection = useGoToSection();
@@ -27,12 +26,11 @@ const Hero = () => {
           LLMs, and what happens when different ideas come together.
         </h2>
         <div className="heroActions">
-          <Button to={resumePagePath}>Download Resume</Button>
-          <Button
-            className="buttonGhost"
-            onClick={() => goToSection("publications")}
-          >
-            Publications
+          <Button onClick={() => goToSection("contact")}>
+            Get in touch
+          </Button>
+          <Button className="buttonGhost" to="/blogs">
+            Read the blog
           </Button>
         </div>
       </main>

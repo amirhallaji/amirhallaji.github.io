@@ -2,7 +2,6 @@ import Button from "./Button";
 import "../styles/SideMenu.css";
 import xmark from "../assets/images/xmark-solid.svg";
 import SiteNav from "./SiteNav";
-import { resumePagePath } from "../lib/resume";
 
 const SideMenu = (props) => {
   return (
@@ -17,10 +16,10 @@ const SideMenu = (props) => {
         <SiteNav onNavigate={() => props.setIsSideMenuOpen(false)} />
       </nav>
       <Button
-        to={resumePagePath}
+        href="mailto:me@amirhallaji.com"
         onClick={() => props.setIsSideMenuOpen(false)}
       >
-        Download Resume
+        Email me
       </Button>
     </div>
   );

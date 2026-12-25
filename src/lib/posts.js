@@ -1,7 +1,7 @@
 const POSTS_BASE = `${process.env.PUBLIC_URL || ""}/posts`;
 
 // Add a slug here for each file in public/posts/<slug>.md
-export const blogSlugs = ["pixel-how-it-started"];
+export const blogSlugs = ["llm-experience-4-now", "pixel-how-it-started"];
 
 export function formatPostDate(date, lang = "en", precision = "day") {
   if (!date) return "";
